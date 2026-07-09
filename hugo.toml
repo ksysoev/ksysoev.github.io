@@ -32,6 +32,11 @@ name = "Tags"
 url = "tags/"
 weight = 10
 
+[[languages.en.menu.main]]
+name = "Resume"
+url = "https://ksysoev.github.io/cv/"
+weight = 15
+
 [params]
 env = "production"
 description = "Memory notes"
